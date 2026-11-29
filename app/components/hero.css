@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Russo+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap');
 *{
     padding: 0px;
     margin: 0px;
@@ -69,8 +69,8 @@
     font-size: 12px;
 }
 .myName{
-    font-size: 80PX;
-    font-family: "Russo One", sans-serif;
+    font-size: 50px;
+      font-family: "Archivo Black", sans-serif;
   font-weight: 400;
   font-style: normal;
 }
@@ -85,8 +85,8 @@
     flex-direction: column;
 }
 .myName{
-    font-size: 40PX;
-   font-family: "Russo One", sans-serif;
+    font-size: 50PX;
+ font-family: "Archivo Black", sans-serif;
   font-weight: 400;
   font-style: normal;
 }

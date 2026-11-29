@@ -11,9 +11,7 @@ export default function Projects(){
                 <h2>Projects</h2>
                 </div>
                     
-                    <a className="mp3" href="https://mp-3-converter-six.vercel.app/"
-                        target="_blank"
-                        rel="noopener noreferrer">
+                   
 
                         <div className="O" >
 
@@ -30,8 +28,22 @@ export default function Projects(){
                                         <div><p>Node.js</p></div>
                                     </div>
 
+                                         <div>
+                                    
 
+                                  
+                                        <a className="big-click" href="https://mp-3-converter-six.vercel.app/"
+                                        target="_blank"
+                                        rel="noopener noreferrer">
+                                            <p id="click"> click here
+                                             </p>
+
+
+                                        </a>
+                                   
                                 </div>
+                                </div>
+                               
 
                                 
 
@@ -42,19 +54,28 @@ export default function Projects(){
                                         <p>Online media conversion tool that processes video files into MP3 audio. Server-side FFmpeg integration for efficient media file processing and audio conversion.</p>
                                     </div>
 
+                                        <a className="small-click" href="https://mp-3-converter-six.vercel.app/"
+                                        target="_blank"
+                                        rel="noopener noreferrer">
+                                            <p id="click"> click here
+                                             </p>
+
+
+                                        </a>
+
                                 </div>
                         
                     </div>
-                    </a>
                     
-                    <a className="mp3" href="https://video-downloader-phi-woad.vercel.app/"
+                    
+                    {/* <a className="mp3" href="https://video-downloader-phi-woad.vercel.app/"
                         target="_blank"
-                        rel="noopener noreferrer">
+                        rel="noopener noreferrer"> */}
                         <div className="O">
 
                                 <div className="left">
                                     <div className="project1">
-                                        <div>< h3>Video Downloader</h3></div>
+                                        <div >< h3>Video Downloader</h3></div>
                                          <div><h4 className="backend">Backend</h4></div>
                                          <div ><h4 className="NF">Not Functioning</h4></div>
                                     </div>
@@ -81,7 +102,7 @@ export default function Projects(){
                                 </div>
                         
                     </div>
-                    </a>
+                    {/* </a> */}
                     
 
                  
