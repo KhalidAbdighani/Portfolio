@@ -30,7 +30,6 @@
     display: grid;
     grid-template-columns: repeat(5, 1fr); 
 
-    
 
 }
 .inner{
@@ -40,7 +39,7 @@
     font-size: 16px;
 }
 li, h4 {
-    padding: 10px;
+    padding: 10px 0px;
 }
 
 .inner h4{
@@ -52,16 +51,27 @@ li, h4 {
 @media (max-width: 800px){
     .grid{
         display: grid;
-         grid-template-columns: repeat(3, 1fr); 
+    grid-template-columns: repeat(6, 1fr); 
     }
 
 
     .inner {
-            border-bottom: 1px solid gray;
-            font-size: 12px;
+         grid-column: span 2;
+    border-bottom: 1px solid gray;
+    font-size: 13px;
     }
+    .inner:nth-child(4),
+  .inner:nth-child(5) {
+    grid-column: span 3;
+  }
 
     .title h2{
-        font-size: 30px;
+        font-size: 25px;
     }
+    .inner h4{
+    color: #c98a4b;
+    font-size: 12px;
+    
+
+}
 }
